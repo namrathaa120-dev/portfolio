@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namratha M — AI & Tech Portfolio</title>
+  <meta name="description" content="Portfolio of Namratha M — Information Science student at VCE Mysore, passionate about AI, cybersecurity, and building impactful tech solutions." />
+  <meta name="keywords" content="Namratha M, portfolio, AI, machine learning, cybersecurity, VCE Mysore, Python, web developer" />
+  <meta name="author" content="Namratha M" />
+  <meta property="og:title" content="Namratha M — AI & Tech Portfolio" />
+  <meta property="og:description" content="Passionate about AI and building impactful networks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">NM<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Namratha</span>
+        <span class="name-line accent-gradient">M</span>
+      </h1>
+      <p class="hero-tagline">Passionate about <span class="type-wrap"><span class="typed" id="typed-text"></span><span class="cursor">|</span></span></p>
+      <p class="hero-location">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+        Mysore, Karnataka, India
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="view-projects-btn">View Projects</a>
+        <a href="#contact" class="btn btn-ghost" id="contact-btn">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <span class="avatar-initials">NM</span>
+            </div>
+          </div>
+          <div class="avatar-stat-card card-gpa">
+            <span class="stat-value">9.23</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="avatar-stat-card card-year">
+            <span class="stat-value">2024</span>
+            <span class="stat-label">Batch</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-intro">
+            Hi! I'm <strong>Namratha M</strong>, a first-year B.E. Information Science student at
+            <strong>Vidhyavardhaka College of Engineering, Mysore</strong>. I'm deeply passionate
+            about Artificial Intelligence, cybersecurity, and IoT — turning ideas into impactful
+            real-world solutions.
+          </p>
+          <p class="about-body">
+            From building autonomous cyber defense systems to experimenting with embedded hardware
+            on Raspberry Pi and Arduino, I thrive at the intersection of software and intelligent
+            systems. I believe technology should not just work — it should <em>defend, adapt, and inspire</em>.
+          </p>
+          <div class="about-edu">
+            <div class="edu-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+            </div>
+            <div class="edu-details">
+              <span class="edu-degree">B.E. Information Science</span>
+              <span class="edu-college">Vidhyavardhaka College of Engineering, Mysore</span>
+              <span class="edu-years">2024 – 2028</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">Skills &amp; Tools</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-delay="0">
+          <div class="skill-icon prog-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+          </div>
+          <h3 class="skill-title">Programming</h3>
+          <div class="skill-tags">
+            <span class="tag">C</span>
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="60">
+          <div class="skill-icon web-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z"/></svg>
+          </div>
+          <h3 class="skill-title">Web Technologies</h3>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="120">
+          <div class="skill-icon db-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M12 2C6.48 2 2 4.02 2 6.5v11C2 19.98 6.48 22 12 22s10-2.02 10-4.5v-11C22 4.02 17.52 2 12 2zm8 13.5c0 1.38-3.58 2.5-8 2.5s-8-1.12-8-2.5V14c1.58 1.09 4.56 1.5 8 1.5s6.42-.41 8-1.5v1.5zm0-5c0 1.38-3.58 2.5-8 2.5S4 11.88 4 10.5V9c1.58 1.09 4.56 1.5 8 1.5S18.42 9.59 20 9v1.5zM12 9C7.58 9 4 7.88 4 6.5S7.58 4 12 4s8 1.12 8 2.5S16.42 9 12 9z"/></svg>
+          </div>
+          <h3 class="skill-title">Databases</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="180">
+          <div class="skill-icon ai-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M21 10.5h-1V9c0-2.76-2.24-5-5-5h-2V2.5C13 1.67 12.33 1 11.5 1S10 1.67 10 2.5V4H8C5.24 4 3 6.24 3 9v1.5H2c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h1V15c0 2.76 2.24 5 5 5h2v1.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V20h2c2.76 0 5-2.24 5-5v-1.5h1c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5zM14 16H10c-.55 0-1-.45-1-1v-1.5h6V15c0 .55-.45 1-1 1zm3-4H7v-2h10v2zm0-4H7V6.5h10V8z"/></svg>
+          </div>
+          <h3 class="skill-title">AI / ML</h3>
+          <div class="skill-tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="240">
+          <div class="skill-icon iot-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+          </div>
+          <h3 class="skill-title">IoT &amp; Hardware</h3>
+          <div class="skill-tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">Raspberry Pi</span>
+            <span class="tag">ESP32</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="300">
+          <div class="skill-icon tools-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+          </div>
+          <h3 class="skill-title">Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-card soft-card" data-delay="360">
+          <div class="skill-icon soft-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <h3 class="skill-title">Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="tag">Leadership</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Teamwork</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card featured" id="cyber-defense-project">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-badge-row">
+              <span class="project-badge badge-featured">⭐ Featured</span>
+              <span class="project-badge badge-completed">✓ Completed</span>
+            </div>
+            <div class="project-category">AI + Web</div>
+          </div>
+          <div class="project-icon-wrap">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="40" height="40"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 14l-3-3 1.41-1.41L11 12.17l4.59-4.58L17 9l-6 6z"/></svg>
+          </div>
+          <h3 class="project-title">Cyber Defense Agent</h3>
+          <p class="project-desc">
+            An autonomous cyber defense system that monitors system activity, detects suspicious behavior
+            in real time, and automatically blocks potential cyber attacks using intelligent rule-based
+            threat classification.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Machine Learning</span>
+            <span class="tech-tag">Flask</span>
+          </div>
+          <div class="project-details">
+            <p>
+              Monitors authentication and file activity logs to detect anomalies in real time.
+              Identifies brute-force logins, unauthorized access, and other threats — automatically
+              triggering account lockouts, access restrictions, and admin alerts.
+            </p>
+          </div>
+          <div class="project-links">
+            <a href="http://10.43.104.149:5000" target="_blank" rel="noopener" class="project-link link-demo" id="cyber-defense-demo">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+              Live Demo
+            </a>
+          </div>
+        </article>
+
+      </div>
+      <p class="projects-note">More projects coming soon — stay tuned! 🚀</p>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Milestones</span>
+        <h2 class="section-title">Achievements</h2>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="achievement-card" id="hackathon-achievement">
+          <div class="ach-number">01</div>
+          <div class="ach-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg>
+          </div>
+          <div class="ach-content">
+            <h3 class="ach-title">Infothon Hackathon</h3>
+            <p class="ach-desc">
+              Participated in a college-level infothon, collaborating with a team to build an AI-based project.
+              Gained hands-on experience in rapid prototyping, teamwork, and presenting technical solutions
+              under pressure.
+            </p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="leadership-achievement">
+          <div class="ach-number">02</div>
+          <div class="ach-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="ach-content">
+            <h3 class="ach-title">Team Leadership</h3>
+            <p class="ach-desc">
+              Took on leadership responsibilities in group projects — organizing workflows, mentoring peers,
+              and improving team efficiency and communication to consistently deliver quality outcomes.
+            </p>
+          </div>
+        </div>
+
+        <div class="achievement-card" id="cgpa-achievement">
+          <div class="ach-number">03</div>
+          <div class="ach-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+          </div>
+          <div class="ach-content">
+            <h3 class="ach-title">Academic Excellence</h3>
+            <p class="ach-desc">
+              Maintaining a strong CGPA of <strong>9.23</strong> in B.E. Information Science at VCE Mysore —
+              demonstrating consistent academic dedication alongside active project work.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <p class="contact-intro">
+        I'm open to collaborations, internships, and exciting tech conversations.
+        Don't hesitate to reach out!
+      </p>
+      <div class="contact-cards">
+
+        <a href="mailto:namrathaa120@gmail.com" class="contact-card" id="email-contact">
+          <div class="contact-icon email-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">namrathaa120@gmail.com</span>
+          </div>
+          <svg class="contact-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M8.59 16.58L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.42z"/></svg>
+        </a>
+
+        <a href="https://www.linkedin.com/in/namratha-m-b212b5401" target="_blank" rel="noopener" class="contact-card" id="linkedin-contact">
+          <div class="contact-icon linkedin-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">namratha-m-b212b5401</span>
+          </div>
+          <svg class="contact-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M8.59 16.58L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.42z"/></svg>
+        </a>
+
+        <a href="https://github.com/namrathaa120-dev" target="_blank" rel="noopener" class="contact-card" id="github-contact">
+          <div class="contact-icon github-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">namrathaa120-dev</span>
+          </div>
+          <svg class="contact-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M8.59 16.58L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.42z"/></svg>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Designed &amp; Built by <span class="footer-name">Namratha M</span> · Mysore, Karnataka · 2025</p>
+      <p class="footer-sub">Information Science · VCE · Powered by passion for AI &amp; tech</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
